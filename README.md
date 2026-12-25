@@ -82,6 +82,6 @@ Then open Claude Code in an empty folder and type `/one-shot-loop` with a one-se
 
 If a question felt wrong, missing or unnecessary, [open an issue](https://github.com/dario1209/skills-storefront/issues).
 
-## Licence
+## License
 
 [MIT](LICENSE). The banner lettering is [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One), used under the SIL Open Font License.

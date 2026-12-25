@@ -14,7 +14,7 @@ Decisions from the interview on 2026-12-25. Update this file when the user chang
 | Content | Text posts | Images and carousels, short video from branded templates, repurposed content |
 | Approval | The user approves every post | Client approval |
 | Review place | Web dashboard | Client logins |
-| Dashboard style | Clean and neutral: light, simple, few brand choices, easy to restyle per client | Client logos and colours |
+| Dashboard style | Clean and neutral: light, simple, few brand choices, easy to restyle per client | Client logos and colors |
 | Loop pace | Stop after each stage | Same |
 
 ## Still open
