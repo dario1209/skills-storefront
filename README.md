@@ -8,6 +8,7 @@ This is where I publish the [Claude Code](https://claude.com/claude-code) skills
 |---|---|
 | [one-shot-loop](skills/one-shot-loop/SKILL.md) | Turning a rough idea into a working first version |
 | [wrap-up](skills/wrap-up/SKILL.md) | Closing a session and starting the next one from a single prompt |
+| [art-director](skills/art-director/SKILL.md) | Finding high-end websites and making something original from what they teach |
 | [social-factory-loop](skills/social-factory-loop/SKILL.md) | Building a social media factory in small, reviewed rounds |
 
 ## one-shot-loop
@@ -38,6 +39,21 @@ It's meant for apps, sites, automations, agents, content, documents and other sk
 5. Gives you a prompt of about one screen, copied to your clipboard, to paste into a new session.
 
 It works best in a project on GitHub with the [GitHub CLI](https://cli.github.com) installed. To start it, type `/wrap-up` when you're ready to stop.
+
+## art-director
+
+**The problem:** ask an AI for a beautiful website and you get the same one as everybody else.
+
+**What the skill does:** it studies exceptional sites before it designs anything.
+
+1. Asks what the site is for and how daring it should be.
+2. Searches sites made with [Cargo](https://cargo.site), [Minimal Gallery](https://minimal.gallery/websites/) and other design galleries, and adds any links you give it.
+3. Opens the best ones in a real browser to work out why they're good.
+4. Builds the opening screen of three different directions, for you to compare live.
+5. Turns the one you choose into a polished Next.js page, checked on desktop and phone.
+6. Remembers what you liked, if you say yes.
+
+It borrows principles, not pages: every direction combines several references and credits them. To start it, type `/art-director` followed by what you're making. The screenshot script needs [Playwright](https://playwright.dev).
 
 ## social-factory-loop: a case study
 
