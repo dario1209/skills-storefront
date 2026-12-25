@@ -31,7 +31,7 @@ Read `references/interview.md` for the question bank and the rules for writing o
 Ask in up to three rounds, with no more than four questions in each:
 
 1. **Direction:** who it's for, budget, what the first version does, how often to stop
-2. **Style:** mood, colour, tone of voice, how much is on screen
+2. **Style:** mood, color, tone of voice, how much is on screen
 3. **Design:** layout, main screen or structure, devices, content
 
 Each round uses the answers from the one before. Skip any question the user has already answered or that wouldn't change what gets built, and stop as soon as you could build with confidence. A small project may need one round.

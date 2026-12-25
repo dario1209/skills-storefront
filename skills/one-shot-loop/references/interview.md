@@ -50,7 +50,7 @@ Use these when they matter to the project:
 | Header | Question | Options to adapt |
 |---|---|---|
 | Mood | How should it feel? | Calm and editorial · Clean and neutral · Bold and playful · Technical and precise |
-| Colour | What should the colour do? | Mostly neutral with one accent · Existing brand colours · Rich and colourful · Dark |
+| Color | What should the color do? | Mostly neutral with one accent · Existing brand colors · Rich and colorful · Dark |
 | Voice | How should the words sound? | Plain and friendly · Expert and direct · Warm and personal · Witty |
 | Density | How much should be visible at once? | One thing at a time · Balanced · Everything at a glance |
 
