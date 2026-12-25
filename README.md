@@ -25,6 +25,20 @@ This is where I publish the [Claude Code](https://claude.com/claude-code) skills
 
 It's meant for apps, sites, automations, agents, content, documents and other skills. To start it, type `/one-shot-loop` followed by your idea.
 
+## wrap-up
+
+**The problem:** a long session ends, and the next one knows nothing about it. You explain everything again, settled decisions get reopened, and unfinished work is forgotten.
+
+**What the skill does:** it closes the session properly and writes the first message of the next one.
+
+1. Looks through the session and the repo for loose ends, and runs the project's quick checks.
+2. Shows one closing plan: what to merge, what to remember and what could come next.
+3. Waits for a single yes, or for your changes.
+4. Commits the work, merges it through a pull request and creates the next branch. If checks fail, the pull request stays open.
+5. Gives you a prompt of about one screen, copied to your clipboard, to paste into a new session.
+
+It works best in a project on GitHub with the [GitHub CLI](https://cli.github.com) installed. To start it, type `/wrap-up` when you're ready to stop.
+
 ## social-factory-loop: a case study
 
 **The project:** agents draft LinkedIn posts, a dashboard is where each one is approved, and Buffer publishes them.
