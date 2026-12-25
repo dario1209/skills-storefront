@@ -7,6 +7,7 @@ This is where I publish the [Claude Code](https://claude.com/claude-code) skills
 | Skill | What it's for | Status |
 |---|---|---|
 | [one-shot-loop](skills/one-shot-loop/SKILL.md) | Turning a rough idea into a working first version | New, not yet tried on a real project |
+| [wrap-up](skills/wrap-up/SKILL.md) | Closing a session and starting the next one from a single prompt | New, not yet tried on a real project |
 | [social-factory-loop](skills/social-factory-loop/SKILL.md) | Building a social media factory in small, reviewed rounds | Case study, in progress |
 
 ## one-shot-loop
