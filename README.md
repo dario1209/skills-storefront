@@ -1,6 +1,6 @@
 ![Skills Storefront: a manga-style sushi-style shop with a cat shopkeeper](assets/storefront.png)
 
-# A collection of practical AI agent skills for building, designing, and shipping better software.
+# Teaching AI coding agents to ask better questions, make fewer assumptions, and build better things.
 
 This is where I publish the [Claude Code](https://claude.com/claude-code) skills I make. A skill is a folder of written instructions that Claude Code follows for a particular kind of task.
 
