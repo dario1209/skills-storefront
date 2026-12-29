@@ -40,7 +40,8 @@ Explain it in this order, one step at a time:
 2. Use a separate account for testing, not one that holds real funds.
 3. Switch to Sepolia. In MetaMask it is under the test networks in the network list, which may need to be shown first.
 4. Get a little test ETH from a Sepolia faucet. It is free. Nobody should pay for it.
-5. Open the TDH site by typing its address, and connect. Connecting shares the address. It does not sign anything.
+5. Open the TDH site by typing its address, `thediscount.house`, and connect. Connecting shares the address. It does not
+   sign anything.
 6. When submitting is available: **check the terms on the review page before the wallet opens.** They are encrypted by
    then, so the wallet shows unreadable data and cannot show the amounts.
 7. In the wallet window, check three things: the network is Sepolia, the contract is the preference book above, and the
