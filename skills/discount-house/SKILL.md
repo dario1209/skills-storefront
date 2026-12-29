@@ -1,9 +1,9 @@
 ---
-name: bundle-interview
-description: Interview a user, one question at a time, to draft a Discount House (TDH) preference bundle or an ATP deposit/withdraw intent, and write it to a bundle JSON for the review page. Use when the user wants to borrow against vesting tokens, lend cUSDC, or deposit into or withdraw from ATP, and wants help working out the terms, or asks how to sign and submit a finished bundle with MetaMask or a local agent. It interviews and explains, and never holds keys, signs, encrypts or submits.
+name: discount-house
+description: Draft a private loan offer with The Discount House (TDH). Interviews the user, one question at a time, to draft a preference bundle or an ATP deposit/withdraw intent, and writes it to a bundle JSON for the review page. Use when the user wants to borrow against vesting tokens, lend cUSDC, or deposit into or withdraw from ATP, and wants help working out the terms, or asks how to sign and submit a finished bundle with MetaMask or a local agent. It interviews and explains, and never holds keys, signs, encrypts or submits.
 ---
 
-# Bundle interview
+# The Discount House
 
 The TDH site is [thediscount.house](https://thediscount.house), and its Desk page is at `/desk`.
 
