@@ -9,7 +9,7 @@ This is where I publish the [Claude Code](https://claude.com/claude-code) skills
 | [one-shot-loop](skills/one-shot-loop/SKILL.md) | Turning a rough idea into a working first version |
 | [wrap-up](skills/wrap-up/SKILL.md) | Closing a session and starting the next one from a single prompt |
 | [art-director](skills/art-director/SKILL.md) | Finding high-end websites and making something original from what they teach |
-| [bundle-interview](skills/bundle-interview/SKILL.md) | Working out the terms of a private loan on The Discount House, without handing over your keys |
+| [bundle-interview](skills/bundle-interview/SKILL.md) | Working out the terms of a private loan on [The Discount House](https://thediscount.house), without handing over your keys |
 | [social-factory-loop](skills/social-factory-loop/SKILL.md) | Building a social media factory in small, reviewed rounds |
 
 ## one-shot-loop
@@ -58,7 +58,7 @@ It borrows principles, not pages: every direction combines several references an
 
 ## bundle-interview
 
-**The problem:** [The Discount House](https://x.com/discounthousefi) (TDH) is a private credit protocol: borrow against tokens that are still vesting, or lend to someone who does. An offer has several terms to set, and an AI that guesses one of them could put you in the wrong loan.
+**The problem:** [The Discount House](https://thediscount.house) (TDH) is a private credit protocol: borrow against tokens that are still vesting, or lend to someone who does. An offer has several terms to set, and an AI that guesses one of them could put you in the wrong loan.
 
 **What the skill does:** it asks, writes your offer down, and explains how to sign it.
 

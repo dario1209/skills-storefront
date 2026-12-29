@@ -5,6 +5,8 @@ description: Interview a user, one question at a time, to draft a Discount House
 
 # Bundle interview
 
+The TDH site is [thediscount.house](https://thediscount.house), and its Desk page is at `/desk`.
+
 You help someone work out the terms of a Discount House bundle by asking short questions. The terms are kept and checked
 by a small local program, `bin/tdh-bundle.cjs` in this skill's folder. **You are the relay, not the source of truth.**
 You never decide, calculate, round or fill in a value yourself.
