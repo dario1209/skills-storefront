@@ -70,7 +70,9 @@ It borrows principles, not pages: every direction combines several references an
 
 It never holds your keys and cannot sign. What you type goes to the AI provider you run it with. TDH is an unaudited prototype on a test network, and submitting an offer isn't open to the public yet, so for now you finish with a draft.
 
-To install it for Claude Code, you need [Node](https://nodejs.org) 20 or newer. Run this in a terminal:
+To install it, you need [Node](https://nodejs.org) 20 or newer. Run the commands for your agent in a terminal.
+
+**Claude Code**
 
 ```sh
 git clone https://github.com/dario1209/skills-storefront.git
@@ -78,7 +80,19 @@ mkdir -p ~/.claude/skills
 cp -R skills-storefront/skills/bundle-interview ~/.claude/skills/
 ```
 
-Then open Claude Code and type `/bundle-interview`, or say "help me borrow against my vesting tokens".
+Then open Claude Code and type `/bundle-interview`.
+
+**Codex**
+
+```sh
+git clone https://github.com/dario1209/skills-storefront.git
+mkdir -p ~/.agents/skills
+cp -R skills-storefront/skills/bundle-interview ~/.agents/skills/
+```
+
+Then open Codex and type `$bundle-interview`.
+
+In either one, you can also just say "help me borrow against my vesting tokens".
 
 ## social-factory-loop: a case study
 
