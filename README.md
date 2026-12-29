@@ -9,7 +9,7 @@ This is where I publish the [Claude Code](https://claude.com/claude-code) skills
 | [one-shot-loop](skills/one-shot-loop/SKILL.md) | Turning a rough idea into a working first version |
 | [wrap-up](skills/wrap-up/SKILL.md) | Closing a session and starting the next one from a single prompt |
 | [art-director](skills/art-director/SKILL.md) | Finding high-end websites and making something original from what they teach |
-| [bundle-interview](skills/bundle-interview/SKILL.md) | Working out the terms of a private loan on [The Discount House](https://thediscount.house), without handing over your keys |
+| [discount-house](skills/discount-house/SKILL.md) | Working out the terms of a private loan on [The Discount House](https://thediscount.house), without handing over your keys |
 | [social-factory-loop](skills/social-factory-loop/SKILL.md) | Building a social media factory in small, reviewed rounds |
 
 ## one-shot-loop
@@ -56,7 +56,7 @@ It works best in a project on GitHub with the [GitHub CLI](https://cli.github.co
 
 It borrows principles, not pages: every direction combines several references and credits them. To start it, type `/art-director` followed by what you're making. The screenshot script needs [Playwright](https://playwright.dev).
 
-## bundle-interview
+## discount-house
 
 **The problem:** [The Discount House](https://thediscount.house) (TDH) is a private credit protocol: borrow against tokens that are still vesting, or lend to someone who does. An offer has several terms to set, and an AI that guesses one of them could put you in the wrong loan.
 
@@ -77,22 +77,24 @@ To install it, you need [Node](https://nodejs.org) 20 or newer. Run the commands
 ```sh
 git clone https://github.com/dario1209/skills-storefront.git
 mkdir -p ~/.claude/skills
-cp -R skills-storefront/skills/bundle-interview ~/.claude/skills/
+cp -R skills-storefront/skills/discount-house ~/.claude/skills/
 ```
 
-Then open Claude Code and type `/bundle-interview`.
+Then open Claude Code and type `/discount-house`.
 
 **Codex**
 
 ```sh
 git clone https://github.com/dario1209/skills-storefront.git
 mkdir -p ~/.agents/skills
-cp -R skills-storefront/skills/bundle-interview ~/.agents/skills/
+cp -R skills-storefront/skills/discount-house ~/.agents/skills/
 ```
 
-Then open Codex and type `$bundle-interview`.
+Then open Codex and type `$discount-house`.
 
 In either one, you can also just say "help me borrow against my vesting tokens".
+
+This skill used to be called `bundle-interview`. If you installed it under that name, delete that folder and install it again.
 
 ## social-factory-loop: a case study
 
