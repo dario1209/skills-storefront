@@ -9,6 +9,7 @@ This is where I publish the [Claude Code](https://claude.com/claude-code) skills
 | [one-shot-loop](skills/one-shot-loop/SKILL.md) | Turning a rough idea into a working first version |
 | [wrap-up](skills/wrap-up/SKILL.md) | Closing a session and starting the next one from a single prompt |
 | [art-director](skills/art-director/SKILL.md) | Finding high-end websites and making something original from what they teach |
+| [bundle-interview](skills/bundle-interview/SKILL.md) | Working out the terms of a private loan on The Discount House, without handing over your keys |
 | [social-factory-loop](skills/social-factory-loop/SKILL.md) | Building a social media factory in small, reviewed rounds |
 
 ## one-shot-loop
@@ -54,6 +55,22 @@ It works best in a project on GitHub with the [GitHub CLI](https://cli.github.co
 6. Remembers what you liked, if you say yes.
 
 It borrows principles, not pages: every direction combines several references and credits them. To start it, type `/art-director` followed by what you're making. The screenshot script needs [Playwright](https://playwright.dev).
+
+## bundle-interview
+
+**The problem:** [The Discount House](https://x.com/discounthousefi) (TDH) is a private credit protocol: borrow against tokens that are still vesting, or lend to someone who does. An offer has several terms to set, and an AI that guesses one of them could put you in the wrong loan.
+
+**What the skill does:** it asks, writes your offer down, and explains how to sign it.
+
+1. Interviews you, or an agent acting for you, one question at a time.
+2. Keeps the terms in a small local program that only accepts values found in your own words.
+3. Answers questions about TDH along the way, from written answers.
+4. Reads the terms back, pointing out every default, and writes them to a bundle file once you agree.
+5. Explains how to sign and submit, with MetaMask or another wallet, or through a local agent you trust.
+
+It never holds your keys and cannot sign. What you type goes to the AI provider you run it with. TDH is an unaudited prototype on a test network, and submitting an offer isn't open to the public yet, so for now you finish with a draft.
+
+It needs [Node](https://nodejs.org) 20 or newer. To start it, type `/bundle-interview`.
 
 ## social-factory-loop: a case study
 
