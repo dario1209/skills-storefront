@@ -81,7 +81,9 @@ To install it, you need [Node](https://nodejs.org) 20 or newer. Run the commands
 **Claude Code**
 
 ```sh
-npx skills add dario1209/skills-storefront --skill discount-house -g -a claude-code
+git clone https://github.com/dario1209/skills-storefront.git
+mkdir -p ~/.claude/skills
+cp -R skills-storefront/skills/discount-house ~/.claude/skills/
 ```
 
 Then open Claude Code and type `/discount-house`.
@@ -89,7 +91,9 @@ Then open Claude Code and type `/discount-house`.
 **Codex**
 
 ```sh
-npx skills add dario1209/skills-storefront --skill discount-house -g -a codex
+git clone https://github.com/dario1209/skills-storefront.git
+mkdir -p ~/.agents/skills
+cp -R skills-storefront/skills/discount-house ~/.agents/skills/
 ```
 
 Then open Codex and type `$discount-house`.
@@ -123,7 +127,7 @@ Then open Claude Code in an empty folder and type `/one-shot-loop` with a one-se
 
 To copy a different skill, change the folder name in the last command.
 
-The `npx skills` commands above use the [skills.sh](https://skills.sh) installer, which reports installs anonymously. To turn that off, put `DISABLE_TELEMETRY=1` in front of the command, or copy the folder as shown here.
+The `npx skills` command for wrap-up uses the [skills.sh](https://skills.sh) installer, which reports installs anonymously. To turn that off, put `DISABLE_TELEMETRY=1` in front of the command, or copy the folder as shown here.
 
 ## Feedback
 
