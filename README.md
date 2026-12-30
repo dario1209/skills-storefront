@@ -39,6 +39,8 @@ It's meant for apps, sites, automations, agents, content, documents and other sk
 4. Commits the work, merges it through a pull request and creates the next branch. If checks fail, the pull request stays open.
 5. Gives you a prompt of about one screen, copied to your clipboard, to paste into a new session.
 
+wrap-up can commit, push and merge your work, and save notes for next time. It shows you the full plan first and waits for your yes.
+
 It works best in a project on GitHub with the [GitHub CLI](https://cli.github.com) installed. To install it for Claude Code, run this in a terminal:
 
 ```sh
