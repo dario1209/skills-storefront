@@ -2,7 +2,7 @@
 
 # Teaching AI coding agents to ask better questions, make fewer assumptions, and build better things.
 
-This is where I publish the [Claude Code](https://claude.com/claude-code) skills I make. A skill is a folder of written instructions that Claude Code follows for a particular kind of task.
+This is where I publish the skills I make. A skill is a folder of written instructions that an AI coding agent follows for a particular kind of task.
 
 | Skill | What it's for |
 |---|---|
