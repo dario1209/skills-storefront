@@ -39,7 +39,13 @@ It's meant for apps, sites, automations, agents, content, documents and other sk
 4. Commits the work, merges it through a pull request and creates the next branch. If checks fail, the pull request stays open.
 5. Gives you a prompt of about one screen, copied to your clipboard, to paste into a new session.
 
-It works best in a project on GitHub with the [GitHub CLI](https://cli.github.com) installed. To start it, type `/wrap-up` when you're ready to stop.
+It works best in a project on GitHub with the [GitHub CLI](https://cli.github.com) installed. To install it for Claude Code, run this in a terminal:
+
+```sh
+npx skills add dario1209/skills-storefront --skill wrap-up -g -a claude-code
+```
+
+To start it, type `/wrap-up` when you're ready to stop.
 
 ## art-director
 
@@ -75,9 +81,7 @@ To install it, you need [Node](https://nodejs.org) 20 or newer. Run the commands
 **Claude Code**
 
 ```sh
-git clone https://github.com/dario1209/skills-storefront.git
-mkdir -p ~/.claude/skills
-cp -R skills-storefront/skills/discount-house ~/.claude/skills/
+npx skills add dario1209/skills-storefront --skill discount-house -g -a claude-code
 ```
 
 Then open Claude Code and type `/discount-house`.
@@ -85,9 +89,7 @@ Then open Claude Code and type `/discount-house`.
 **Codex**
 
 ```sh
-git clone https://github.com/dario1209/skills-storefront.git
-mkdir -p ~/.agents/skills
-cp -R skills-storefront/skills/discount-house ~/.agents/skills/
+npx skills add dario1209/skills-storefront --skill discount-house -g -a codex
 ```
 
 Then open Codex and type `$discount-house`.
@@ -118,6 +120,10 @@ cp -R skills-storefront/skills/one-shot-loop ~/.claude/skills/
 ```
 
 Then open Claude Code in an empty folder and type `/one-shot-loop` with a one-sentence idea.
+
+To copy a different skill, change the folder name in the last command.
+
+The `npx skills` commands above use the [skills.sh](https://skills.sh) installer, which reports installs anonymously. To turn that off, put `DISABLE_TELEMETRY=1` in front of the command, or copy the folder as shown here.
 
 ## Feedback
 
